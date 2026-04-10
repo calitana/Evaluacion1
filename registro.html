@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+    <title>DogCat</title>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-sm bg-light navbar-light justify-content-center">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="registro.html">Registro</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contacto.html">Contacto</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main class="container mt-3 border" style="text-align: left;">
+        <form action="#" method="get">
+            <div>
+                <label for="nombreMascota">Ingrese nombre de su mascota :</label>
+                <input type="text" name="nombreMascota" placeholder="Ej: Mani" required>
+            </div>
+            <div>
+                <label for="edadMascota">Ingrese edad de su mascota :</label>
+                <input type="number" name="edadMascota" placeholder="En años, ej: 5" required>
+            </div>
+            <div>
+                <label for="tipoMascota">Seleccione el tipo de su mascota :</label>
+                <select name="tipoMascota" required>
+                    <option value="op1"></option>
+                    <option value="op2">Perro</option>
+                    <option value="op3">Gato</option>
+                </select>
+            </div>
+            <div>
+                <label for="genero">Seleccione el género de su mascota :</label>
+                <input type="radio" name="genero" value="macho" required> Macho
+                <input type="radio" name="genero" value="hembra" required> Hembra
+            </div>
+            <div>
+                <label for="sintomas">Ingrese los sintomas :</label>
+                <textarea name="sintomas" placeholder="Describa los sintomas" required></textarea>
+            </div>
+            <div>
+                <label for="fechaControl">Ingrese fecha para control:</label>
+                <input type="date" name="fechaControl" required>
+            </div>
+            <div>
+                <label for="telefono">Ingrese su número de teléfono :</label>
+                <input type="tel" name="telefono" placeholder="Ej: 912345678" pattern="[0-9] {9}">
+            </div>
+            <div>
+                <input type="checkbox" name="terminos" required>
+                <label for="terminos">Acepto los términos y condiciones</label>
+            </div>
+            <div class="text-center">
+                <button class="btn btn-outline-info" type="submit">Enviar</button>
+            </div>
+        </form>
+
+    </main>
+    <footer>
+        <p> Catalina Alejandra Aravena Alfaro </p>
+        <p>
+            <a href="https://github.com/calitana/Eva1">Repositorio</a>
+        </p>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,20 @@
+/*es para elegir la letra de todo*/
+*{
+    font-family: 'Courier New', Courier, monospace;
+}
+/*para ponerle color al footer y centrarlo*/
+
+footer{
+    background-color: #c5ddf5;
+    padding: 20px 0;
+    text-align: center;
+}
+/*para darle estilo a los inputs, selects y textareas*/
+
+input, select, textarea{
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0 15px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
