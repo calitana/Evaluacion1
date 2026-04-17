@@ -23,6 +23,7 @@
     text-align: center;
     text-transform: uppercase;
 }
+/*para que el radio del género se vea ordenado*/
 .contenedor-genero{
     display: flex;
     width: 100%;
