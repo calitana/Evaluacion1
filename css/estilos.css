@@ -3,18 +3,34 @@
     font-family: 'Courier New', Courier, monospace;
 }
 /*para ponerle color al footer y centrarlo*/
-
-footer{
+.contenedor-footer{
     background-color: #c5ddf5;
     padding: 20px 0;
     text-align: center;
 }
 /*para darle estilo a los inputs, selects y textareas*/
-
-input, select, textarea{
+.contenedor-datos{
     width: 100%;
     padding: 10px;
     margin: 5px 0 15px 0;
     border: 1px solid #ccc;
     border-radius: 4px;
+}
+/*para cambiar el estilo del titulo*/
+.contenedor-titulo{
+    background-color: #c5ddf5;
+    padding: 20px 0;
+    text-align: center;
+    text-transform: uppercase;
+}
+.contenedor-genero{
+    display: flex;
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0 15px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    align-items: center;
+    gap: 15px;
+    cursor: pointer;
 }
